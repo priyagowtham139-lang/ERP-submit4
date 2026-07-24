@@ -1,0 +1,303 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Pricing | Corevo ERP</title>
+<meta name="description" content="Simple, transparent Corevo pricing — pay per app, per user.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><rect width=%22100%22 height=%22100%22 rx=%2224%22 fill=%22%230B0F14%22/><rect x=%2222%22 y=%2222%22 width=%2224%22 height=%2224%22 rx=%226%22 fill=%22%2316C79A%22/><rect x=%2254%22 y=%2222%22 width=%2224%22 height=%2224%22 rx=%226%22 fill=%22%23D4A548%22/><rect x=%2222%22 y=%2254%22 width=%2224%22 height=%2224%22 rx=%226%22 fill=%22%23D4A548%22/><rect x=%2254%22 y=%2254%22 width=%2224%22 height=%2224%22 rx=%226%22 fill=%22%2316C79A%22/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="index.html" class="brand" aria-label="Corevo home">
+      <img src="assets/logo_white.webp" alt="Corevo" class="brand-mark">
+    </a>
+
+    <nav class="main-nav" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="apps.html">Apps</a>
+      <a href="solutions.html">Solutions</a>
+      <a href="pricing.html">Pricing</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <a href="bag.html" class="icon-btn" aria-label="View bag">
+        <i class="fa-solid fa-bag-shopping"></i>
+        <span class="bag-count">0</span>
+      </a>
+      <a href="login.html" class="btn btn-primary btn-signin">
+        <i class="fa-solid fa-user"></i><span class="txt">&nbsp;Sign In</span>
+      </a>
+      <button class="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="mobile-nav-overlay"></div>
+<nav class="mobile-nav" aria-label="Mobile">
+  <button class="mobile-nav-close" aria-label="Close menu"><i class="fa-solid fa-xmark"></i></button>
+  <ul class="mobile-nav-links">
+    <li><a href="index.html"><i class="fa-solid fa-house"></i>&nbsp; Home</a></li>
+    <li><a href="apps.html"><i class="fa-solid fa-table-cells"></i>&nbsp; Apps</a></li>
+    <li><a href="solutions.html"><i class="fa-solid fa-diagram-project"></i>&nbsp; Solutions</a></li>
+    <li><a href="pricing.html"><i class="fa-solid fa-tag"></i>&nbsp; Pricing</a></li>
+    <li><a href="about.html"><i class="fa-solid fa-building"></i>&nbsp; About</a></li>
+    <li><a href="contact.html"><i class="fa-solid fa-envelope"></i>&nbsp; Contact</a></li>
+  </ul>
+  <div class="mobile-nav-actions">
+    <a href="bag.html" class="btn btn-ghost btn-block"><i class="fa-solid fa-bag-shopping"></i> My Bag</a>
+    <a href="login.html" class="btn btn-primary btn-block"><i class="fa-solid fa-user"></i> Sign In</a>
+    <div class="mobile-nav-social">
+      <a href="404.html" class="js-social-link" data-target="404.html" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="404.html" class="js-social-link" data-target="404.html" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+      <a href="404.html" class="js-social-link" data-target="404.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="404.html" class="js-social-link" data-target="404.html" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+    </div>
+  </div>
+</nav>
+
+<main>
+<!-- ============ 1. PAGE HERO ============ -->
+<section class="page-hero page-hero--video">
+   <video class="page-hero-bg" src="assets/pricing.mp4" muted loop playsinline preload="metadata" disablePictureInPicture disableRemotePlayback controlsList="nodownload nofullscreen noremoteplayback noplaybackrate" oncontextmenu="return false;"></video>
+  <div class="container">
+    <span class="eyebrow">Pricing</span>
+    <h1>Pay only for the apps and seats you use.</h1>
+    <p class="lead">No bundled modules you'll never open. Start free, add apps as your team grows, and switch plans anytime.</p>
+    <div class="crumb"><a href="index.html">Home</a> / <span>Pricing</span></div>
+  </div>
+</section>
+
+<!-- ============ 2. PRICING PLANS ============ -->
+<section class="section alt">
+  <div class="container">
+    <div class="section-head reveal" style="text-align:center; margin-inline:auto;">
+      <span class="eyebrow">Plans</span>
+      <h2 class="section-title">Three plans, one upgrade path.</h2>
+      <p class="lead" style="margin-top:.8rem;">Start free, scale as you grow. No hidden fees, no surprises.</p>
+    </div>
+    <div style="display:flex; justify-content:center; align-items:center; gap:1rem; margin-bottom:2.4rem;">
+      <span style="font-size:.9rem; font-weight:600;">Monthly</span>
+      <button class="toggle-switch" id="billing-toggle" aria-label="Toggle annual billing"></button>
+      <span style="font-size:.9rem; font-weight:600;">Annual <span style="color:var(--teal-deep); font-family:var(--f-mono); font-size:.75rem;">(save 20%)</span></span>
+    </div>
+    <div class="grid-3 reveal-stagger" style="align-items:start;">
+      <div class="card" style="text-align:center;">
+        <h3 class="card-title">Starter</h3>
+        <p style="margin-bottom:1rem; color:var(--slate);">For small teams getting organized.</p>
+        <div style="font-family:var(--f-display); font-size:2.5rem; margin-bottom:1.2rem;"><span class="price" data-monthly="0" data-annual="0">$0</span><span style="font-size:.85rem; color:var(--slate); font-family:var(--f-body);">/user/mo</span></div>
+        <ul class="feature-list" style="margin-top:0; text-align:left;">
+          <li><span class="fi"><i class="fa-solid fa-check"></i></span><span>1 app of your choice</span></li>
+          <li><span class="fi"><i class="fa-solid fa-check"></i></span><span>Up to 2 users</span></li>
+          <li><span class="fi"><i class="fa-solid fa-check"></i></span><span>Community support</span></li>
+        </ul>
+        <a href="404.html" class="btn btn-outline btn-block" style="margin-top:1.6rem;">Start Free</a>
+      </div>
+      <div class="card" style="border-color:var(--gold); box-shadow:var(--shadow-gold); text-align:center; position:relative; transform:scale(1.03);">
+        <h3 class="card-title">Growth</h3>
+        <p style="margin-bottom:1rem; color:var(--slate);">For teams running daily operations.</p>
+        <div style="font-family:var(--f-display); font-size:2.5rem; margin-bottom:1.2rem;"><span class="price" data-monthly="18" data-annual="14">$18</span><span style="font-size:.85rem; color:var(--slate); font-family:var(--f-body);">/user/mo</span></div>
+        <ul class="feature-list" style="margin-top:0; text-align:left;">
+          <li><span class="fi"><i class="fa-solid fa-check"></i></span><span>All apps included</span></li>
+          <li><span class="fi"><i class="fa-solid fa-check"></i></span><span>Unlimited users &amp; records</span></li>
+          <li><span class="fi"><i class="fa-solid fa-check"></i></span><span>Priority support</span></li>
+        </ul>
+        <a href="404.html" class="btn btn-primary btn-block" style="margin-top:1.6rem;">Start Free Trial</a>
+      </div>
+      <div class="card" style="text-align:center;">
+        <h3 class="card-title">Enterprise</h3>
+        <p style="margin-bottom:1rem; color:var(--slate);">For multi-entity organizations.</p>
+        <div style="font-family:var(--f-display); font-size:2.5rem; margin-bottom:1.2rem;">Custom</div>
+        <ul class="feature-list" style="margin-top:0; text-align:left;">
+          <li><span class="fi"><i class="fa-solid fa-check"></i></span><span>Dedicated infrastructure</span></li>
+          <li><span class="fi"><i class="fa-solid fa-check"></i></span><span>SSO &amp; advanced permissions</span></li>
+          <li><span class="fi"><i class="fa-solid fa-check"></i></span><span>SLA-backed support</span></li>
+        </ul>
+        <a href="404.html" class="btn btn-outline btn-block" style="margin-top:1.6rem;">Talk to Sales</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 3. FEATURE COMPARISON ============ -->
+<section class="section alt">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">Compare plans</span><h2 class="section-title">What's included at each level.</h2></div>
+    <div class="panel reveal" style="overflow-x:auto;">
+      <table class="data-table">
+        <thead><tr><th>Feature</th><th class="highlight">Starter</th><th class="highlight">Growth</th><th class="highlight">Enterprise</th></tr></thead>
+        <tbody>
+          <tr><td>Apps included</td><td class="highlight">1</td><td class="highlight">All 14</td><td class="highlight">All 14 + custom</td></tr>
+          <tr><td>Users</td><td class="highlight">Up to 2</td><td class="highlight">Unlimited</td><td class="highlight">Unlimited</td></tr>
+          <tr><td>Automation rules</td><td class="highlight">—</td><td class="highlight">Unlimited</td><td class="highlight">Unlimited</td></tr>
+          <tr><td>Support</td><td class="highlight">Community</td><td class="highlight">Priority (24h)</td><td class="highlight">Dedicated + SLA</td></tr>
+          <tr><td>Single sign-on</td><td class="highlight">—</td><td class="highlight">—</td><td class="highlight">Included</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4. ADD-ONS ============ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">Add-on apps</span><h2 class="section-title">Need just one extra module? Add it à la carte.</h2></div>
+    <div class="grid-4 reveal-stagger">
+      <div class="product-card">
+        <div class="product-media"><img src="assets/helpdesk.webp" alt="Helpdesk" class="product-img"></div>
+        <div class="product-body"><span class="cat">Support</span><h3 class="card-title">Helpdesk</h3><p>Ticketing and SLAs for customer support teams.</p>
+          <div class="product-foot"><span class="product-price">$15<small>/user/mo</small></span><button class="add-bag-btn" data-id="a9" data-name="Helpdesk" data-cat="Support" data-price="15" data-icon="helpdesk"><i class="fa-solid fa-plus"></i> Add</button></div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-media"><img src="assets/projects2.webp" alt="Project" class="product-img"></div>
+        <div class="product-body"><span class="cat">Operations</span><h3 class="card-title">Project</h3><p>Task boards and timesheets for delivery teams.</p>
+          <div class="product-foot"><span class="product-price">$14<small>/user/mo</small></span><button class="add-bag-btn" data-id="a6" data-name="Project" data-cat="Operations" data-price="14" data-icon="project"><i class="fa-solid fa-plus"></i> Add</button></div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-media"><img src="assets/website_builder_2.webp" alt="Website Builder" class="product-img"></div>
+        <div class="product-body"><span class="cat">Sales</span><h3 class="card-title">Website Builder</h3><p>Storefronts connected directly to Inventory &amp; Sales.</p>
+          <div class="product-foot"><span class="product-price">$12<small>/user/mo</small></span><button class="add-bag-btn" data-id="a8" data-name="Website Builder" data-cat="Sales" data-price="12" data-icon="website"><i class="fa-solid fa-plus"></i> Add</button></div>
+        </div>
+      </div>
+      <div class="product-card">
+        <div class="product-media"><img src="assets/Bill2.webp" alt="Manufacturing" class="product-img"></div>
+        <div class="product-body"><span class="cat">Operations</span><h3 class="card-title">Manufacturing</h3><p>Bills of materials and shop-floor scheduling.</p>
+          <div class="product-foot"><span class="product-price">$26<small>/user/mo</small></span><button class="add-bag-btn" data-id="a7" data-name="Manufacturing" data-cat="Operations" data-price="26" data-icon="manufacturing"><i class="fa-solid fa-plus"></i> Add</button></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 5. FAQ ============ -->
+<section class="section alt">
+  <div class="container">
+    <div class="section-head reveal"><span class="eyebrow">FAQ</span><h2 class="section-title">Pricing questions, answered.</h2></div>
+    <div>
+      <div class="faq-item open">
+        <button class="faq-q">Can I switch plans later? <i class="fa-solid fa-plus"></i></button>
+        <div class="faq-a"><p>Yes — upgrade, downgrade or add individual apps anytime from your account settings. Changes are prorated automatically.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Is there a free trial on Growth? <i class="fa-solid fa-plus"></i></button>
+        <div class="faq-a"><p>Every Growth plan includes a 14-day free trial with full access to all apps — no credit card required to start.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">Do you offer discounts for nonprofits? <i class="fa-solid fa-plus"></i></button>
+        <div class="faq-a"><p>Yes, registered nonprofits and educational institutions receive 30% off Growth and Enterprise plans.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q">What happens if I remove an app? <i class="fa-solid fa-plus"></i></button>
+        <div class="faq-a"><p>Your data is retained for 90 days in case you reactivate the app, after which it can be permanently deleted on request.</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 6. CTA ============ -->
+<section class="section">
+  <div class="container reveal">
+    <div class="cta-banner">
+      <div><span class="eyebrow" style="color:rgba(255,255,255,.85);">Still deciding?</span><h2 style="margin-top:.8rem;">Try Corevo free for 14 days — cancel anytime.</h2></div>
+      <a href="signup.html" class="btn btn-gold">Start Free Trial <i class="fa-solid fa-rocket"></i></a>
+    </div>
+  </div>
+</section>
+
+<script>
+  var billingToggle = document.getElementById('billing-toggle');
+  var isAnnual = false;
+  billingToggle && billingToggle.addEventListener('click', function(){
+    isAnnual = !isAnnual;
+    billingToggle.classList.toggle('on', isAnnual);
+    document.querySelectorAll('.price').forEach(function(el){
+      var val = isAnnual ? el.getAttribute('data-annual') : el.getAttribute('data-monthly');
+      el.textContent = '$' + val;
+    });
+  });
+</script>
+
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-col footer-brand open">
+        <a href="index.html"><img src="assets/logo_white.webp" alt="Corevo" style="height:24px; width:auto;"></a>
+        <p style="color:rgba(243,245,248,.68); font-size:.85rem; margin:8px 0 12px;">Stackly helps businesses streamline operations with an all-in-one platform for CRM, sales, inventory, accounting, and more.</p>
+        <div class="footer-social">
+          <a href="404.html" class="js-social-link" data-target="404.html" aria-label="LinkedIn"><i class="fa-brands fa-linkedin-in"></i></a>
+          <a href="404.html" class="js-social-link" data-target="404.html" aria-label="Twitter"><i class="fa-brands fa-x-twitter"></i></a>
+          <a href="404.html" class="js-social-link" data-target="404.html" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="404.html" class="js-social-link" data-target="404.html" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <button class="footer-toggle" type="button">Quicklinks <i class="fa-solid fa-chevron-down"></i></button>
+        <div class="footer-col-body">
+          <h4 class="desktop-only-label">Quicklinks</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="apps.html">Apps</a></li>
+            <li><a href="solutions.html">Solutions</a></li>
+            <li><a href="pricing.html">Pricing</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <button class="footer-toggle" type="button">Company <i class="fa-solid fa-chevron-down"></i></button>
+        <div class="footer-col-body">
+          <h4 class="desktop-only-label">Company</h4>
+          <ul>
+            <li><a href="404.html">CRM</a></li>
+            <li><a href="404.html">Sales</a></li>
+            <li><a href="404.html">Inventory</a></li>
+            <li><a href="404.html">Accounting</a></li>
+            <li><a href="404.html">HR &amp; Payroll</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-col">
+        <button class="footer-toggle" type="button">Get In Touch <i class="fa-solid fa-chevron-down"></i></button>
+        <div class="footer-col-body">
+          <h4>Get in Touch</h4>
+          <div class="footer-address"><i class="fa-solid fa-location-dot"></i><span>MMR COMPLEX, SALEM, Tamil Nadu 636008</span></div>
+          <div class="footer-address"><i class="fa-solid fa-phone"></i><span>+91 70107 92745</span></div>
+          <div class="footer-address"><i class="fa-solid fa-envelope"></i><span>info@thestackly.com</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>&copy; 2026 Corevo Software Pvt. Ltd. All rights reserved.</p>
+      <div class="footer-bottom-links">
+        <a href="404.html" class="js-social-link" data-target="404.html">Privacy Policy</a>
+        <a href="404.html" class="js-social-link" data-target="404.html">Terms of Service</a>
+        <a href="404.html" class="js-social-link" data-target="404.html">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+<script src="js/main.js"></script>
+<script src="js/cart.js"></script>
+</body>
+</html>
